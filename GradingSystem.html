@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function calculateGrade(marks) {
+            if (marks >= 90) {
+                return "Grade A";
+            } else if (marks >= 75) {
+                return "Grade B";
+            } else if (marks >= 60) {
+                return "Grade C";
+            } else {
+                return "Fail";
+            }
+        }
+        for (let i = 1; i <= 3; i++) {
+            let name = prompt("Enter student " + i + " name:");
+            let marks = parseInt(prompt("Enter marks for " + name + " (out of 100):"));
+            let grade = calculateGrade(marks);
+            console.log("Student: " + name + " | Marks: " + marks + " | " + grade); 
+        }
+    </script>
+</body>
+</html>
